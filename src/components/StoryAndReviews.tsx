@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { motion } from 'motion/react'
-import { Star, Sparkles, Send, CheckCircle2, Mail, MessageCircle, Phone, Shield, Award } from 'lucide-react'
+import { Star, Sparkles, Send, CheckCircle2, Mail, MessageCircle, Shield, Award } from 'lucide-react'
 import { BrandLogo } from './BrandLogo'
 import type { StoreReview, StoreSettings } from '../types'
 import { normalizeWhatsAppNumber } from '../utils/payment'
@@ -203,10 +203,6 @@ export const StoryAndReviews: React.FC<StoryAndReviewsProps> = ({
                   <a href={`https://wa.me/${normalizeWhatsAppNumber(settings.whatsappNumber)}`} target="_blank" rel="noopener noreferrer" className="font-medium hover:text-[#B36D6D]">
                     WhatsApp concierge: {settings.whatsappNumber}
                   </a>
-                </div>}
-                {settings.phone && <div className="flex items-center gap-2.5">
-                  <Phone className="w-4 h-4 text-[#B36D6D]" />
-                  <a href={`tel:${settings.phone}`} className="font-medium hover:text-[#B36D6D]">Phone: {settings.phone}</a>
                 </div>}
               </div>
             </div>

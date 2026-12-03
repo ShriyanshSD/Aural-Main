@@ -240,7 +240,7 @@ function StorefrontApp() {
   const scrollAnimationRef = useRef<number | null>(null)
   const originalScrollBehaviorRef = useRef<string | null>(null)
   // Theme state
-  const [isDarkMode, setIsDarkMode] = useState(signupResume?.isDarkMode ?? readSavedTheme() ?? false)
+  const [isDarkMode, setIsDarkMode] = useState(signupResume?.isDarkMode ?? readSavedTheme() ?? true)
 
   // Navigation & View state
   const [activeTab, setActiveTab] = useState<AppTab>(signupResume?.activeTab ?? 'home')
